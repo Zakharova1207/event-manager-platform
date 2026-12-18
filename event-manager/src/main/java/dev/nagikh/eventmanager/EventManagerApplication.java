@@ -1,4 +1,4 @@
-package dev.sorokin.eventmanager;
+package dev.nagikh.eventmanager;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
