@@ -1,3 +1,18 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: none
+  sql:
+    init:
+      mode: never
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/changelog-master.yaml
+
 databaseChangeLog:
   - include:
-      file: db/changelog/changesets/0001-starter-baseline.yaml
+      file: 001_create_locations.sql
+      relativeToChangelogFile: true
+  - include:
+      file: 002_create_locations.sql
+      relativeToChangelogFile: true
